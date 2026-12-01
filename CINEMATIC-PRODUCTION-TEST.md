@@ -1,0 +1,7 @@
+# Cinematic production test 01
+
+Use the privately supplied production package (source footage, reference animation, comparison cut and job.json). Never commit or publish those media files, the private job manifest, or derived renders. Keep them outside version control.
+
+Read AGENT_GUIDE.md first. This is a source-footage request: run source_media_review, select the appropriate footage-led pipeline from pipeline_defs, read the manifest, run preflight and follow stage-director skills and checkpoints. Use existing local composition/rendering tools; no paid API or external media upload without explicit approval. Do not substitute an ad-hoc editing script for the OpenMontage pipeline.
+
+Produce a 9:16 sports-documentary reel with intentional cuts, shot-specific color correction, coherent contrast and natural skin tones, restrained saturation, controlled highlights, slightly cool shadows, subtle motion graphics, clean white typography and sparing yellow accents. Preserve original people, original voice and retained source audio; no added music or sound effects by default. Keep graphics clear of faces and platform UI. Use the approved motion reference and comparison edit privately. Export H.264 MP4, 30 fps, 1080x1920 canvas if supported, disclosing upscaling. Deliver preview, edit decision list, grading settings, pipeline logs and actual cost. Do not claim completion until the output plays and technical checks pass. Main branch remains unchanged.
